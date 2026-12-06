@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: blue;
+    color: white;
+    margin: 20px;
+    line-height: 1.5;
+}
+
+.site-header {
+    margin-bottom: 10px;
+}
+
+.site-header h1 {
+    margin-bottom: 5px;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.site-header p {
+    margin-top: 5px;
+    margin-bottom: 10px; 
+}
+
+.welcome-section,
+.focus-section {
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* Pushes the bullet points to the right */
+ul {
+    padding-left: 40px;
+}
+
+.site-footer {
+    margin-top: 25px;
+}
+
+.site-nav ul {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.site-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-nav a:hover {
+    text-decoration: underline;
+}
+
+.samples-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+}
+
+.sample-card img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 5px;
+}
+
+/* Makes the grid stack into a single column on mobile screens */
+@media (max-width: 768px) {
+    .samples-grid {
+        grid-template-columns: 1fr;
+    }
+}
